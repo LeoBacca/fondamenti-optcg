@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Costruzione & Tuning del Mazzo — Fondamenti OPTCG</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="topbar">
+  <div class="brand"><span class="logo">OP</span><span>Fondamenti OPTCG<small>cervellone interattivo</small></span></div>
+  <nav class="topnav">
+    <a href="../index.html">Hub</a>
+    <a href="../quiz.html">🎮 Tutor</a>
+    <a href="area-0.html" data-area="0">Pratica</a>
+    <a href="area-1.html" data-area="1">Strategia</a>
+    <a href="area-2.html" data-area="2">Risorse</a>
+    <a href="area-3.html" data-area="3">Macro</a>
+    <a href="area-4.html" data-area="4">Lethal</a>
+    <a href="area-5.html" data-area="5" class="active">Mazzo</a>
+    <a href="area-6.html" data-area="6">Archetipi</a>
+    <a href="area-7.html" data-area="7">VOD</a>
+  </nav>
+</div>
+<div id="area-root"><div class="loading">Caricamento…</div></div>
+<div class="panel-scrim" id="scrim" onclick="window.closeDetail()"></div>
+<aside class="detail" id="detail"></aside>
+<script src="../assets/graph_data.js"></script>
+<script src="../assets/content_data.js"></script>
+<script src="../assets/diagrams.js"></script>
+<script src="../assets/graph.js"></script>
+<script src="../assets/app.js"></script>
+<script>window.addEventListener('DOMContentLoaded',function(){window.renderArea(5);});</script>
+</body>
+</html>
